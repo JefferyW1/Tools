@@ -25,3 +25,8 @@ sudo curl -o /root/update_hosts.sh https://raw.githubusercontent.com/JefferyW1/T
 ```
 sudo curl -o /root/smtp-port.sh https://raw.githubusercontent.com/JefferyW1/Tools/refs/heads/main/smtp-port.sh && sudo chmod +x /root/smtp-port.sh && ./smtp-port.sh
 ```
+
+# haproxy tcp.sh的使用方式
+```
+bash <(curl -fsSL https://raw.githubusercontent.com/JefferyW1/Tools/refs/heads/main/tune-linux-for-haproxy-tcp.sh) 
+```
