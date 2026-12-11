@@ -30,3 +30,8 @@ sudo curl -o /root/smtp-port.sh https://raw.githubusercontent.com/JefferyW1/Tool
 ```
 bash <(curl -fsSL https://raw.githubusercontent.com/JefferyW1/Tools/refs/heads/main/tune-linux-for-haproxy-tcp.sh) 
 ```
+
+# pfgo tcp.sh的使用方式
+```
+bash <(curl -sL "https://scripts.zeroteam.top/PortForwardGo/tcp.sh")
+```
